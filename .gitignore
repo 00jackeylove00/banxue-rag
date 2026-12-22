@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.env
+.env.*
+var/
+__pycache__/
+*.pyc
+*.sqlite*
+*.log
+*.onnx*
+.vscode/
+.idea/

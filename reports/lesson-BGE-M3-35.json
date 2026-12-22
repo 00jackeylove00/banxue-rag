@@ -1,0 +1,79 @@
+{
+  "mode": "BGE-M3",
+  "question": "RRF 融合的平均延迟是多少毫秒？",
+  "cloud": false,
+  "records": [
+    {
+      "stage": "导入前",
+      "scope": "全部课程",
+      "first": "R01-3",
+      "citations": [],
+      "method": "证据不足",
+      "answer": "当前资料里没有找到足够的依据。请补充相关讲义，或换一个更具体的课程问题。",
+      "passed": true
+    },
+    {
+      "stage": "导入后",
+      "scope": "全部课程",
+      "first": "U59e7f9136a70a9-1",
+      "citations": [
+        "U59e7f9136a70a9-1"
+      ],
+      "method": "原文摘录",
+      "answer": "以下为课堂模拟数据。RRF 融合的平均延迟为 12 毫秒。该数值只用于演示资料导入与引用，不代表本机实测速度。 [1]",
+      "passed": true
+    },
+    {
+      "stage": "仅查自定义资料",
+      "scope": "我的资料",
+      "first": "U59e7f9136a70a9-1",
+      "citations": [
+        "U59e7f9136a70a9-1"
+      ],
+      "method": "原文摘录",
+      "answer": "以下为课堂模拟数据。RRF 融合的平均延迟为 12 毫秒。该数值只用于演示资料导入与引用，不代表本机实测速度。 [1]",
+      "passed": true
+    },
+    {
+      "stage": "限制到内置课程",
+      "scope": "RAG 实训",
+      "first": "R01-3",
+      "citations": [],
+      "method": "证据不足",
+      "answer": "当前资料里没有找到足够的依据。请补充相关讲义，或换一个更具体的课程问题。",
+      "passed": true
+    },
+    {
+      "stage": "移除后",
+      "scope": "全部课程",
+      "first": "R01-3",
+      "citations": [],
+      "method": "证据不足",
+      "answer": "当前资料里没有找到足够的依据。请补充相关讲义，或换一个更具体的课程问题。",
+      "passed": true
+    },
+    {
+      "stage": "替换模拟数值",
+      "scope": "全部课程",
+      "first": "Ua4061d1cf86a88-1",
+      "citations": [
+        "Ua4061d1cf86a88-1"
+      ],
+      "method": "原文摘录",
+      "answer": "以下为课堂模拟数据。RRF 融合的平均延迟为 35 毫秒。该数值只用于演示资料导入与引用，不代表本机实测速度。 [1]",
+      "passed": true
+    },
+    {
+      "stage": "恢复初始库",
+      "scope": "全部课程",
+      "first": "R01-3",
+      "citations": [],
+      "method": "证据不足",
+      "answer": "当前资料里没有找到足够的依据。请补充相关讲义，或换一个更具体的课程问题。",
+      "passed": true
+    }
+  ],
+  "duplicate_status": 409,
+  "final_chunks": 36,
+  "changed_value": 35
+}
